@@ -1,0 +1,305 @@
+/* PALETA AZUL OSCURO - Moderna y Profesional */
+/* Estilos Generales */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #0d1b2a;
+}
+
+/* HEADER */
+.header {
+    background: linear-gradient(135deg, #1b263b, #415a77);
+    color: white;
+    padding: 30px 20px;
+    text-align: left;
+    box-shadow: 0 4px 15px rgba(27, 38, 59, 0.5);
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+.header p {
+    margin: 10px 0 0 0;
+    font-size: 1.2rem;
+    font-weight: 500;
+    color: #00d4ff;
+}
+
+.header-label {
+    font-size: 0.9rem;
+    opacity: 0.9;
+    font-weight: 300;
+}
+
+/* MAIN */
+.main {
+    background: linear-gradient(to bottom, #1b263b, #0d1b2a);
+    padding: 30px;
+    min-height: 300px;
+    color: #e0e1dd;
+}
+
+.main h2 {
+    color: #00d4ff;
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+.main h3 {
+    color: #00d4ff;
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.main-label {
+    font-size: 0.85rem;
+    color: #778da9;
+    font-weight: 600;
+}
+
+.main p {
+    line-height: 1.8;
+    color: #c8d3e0;
+    text-align: justify;
+    font-weight: 400;
+}
+
+/* FOTO REDONDA EN MAIN CON CONTENEDOR */
+.foto-container {
+    position: relative;
+    width: 200px;
+    margin: 0 auto 25px auto;
+}
+
+.foto-perfil {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    border: 5px solid #00d4ff;
+    box-shadow: 0 8px 20px rgba(0, 212, 255, 0.4);
+}
+
+/* OBJETO ANIMADO - COHETE CON BALANCEO */
+.objeto-animado {
+    position: absolute;
+    font-size: 3rem;
+    z-index: 10;
+}
+
+.objeto-cohete {
+    left: -80px;
+    top: 50%;
+    transform-origin: center;
+    animation: balanceo 2.5s ease-in-out infinite;
+}
+
+@keyframes balanceo {
+    0%, 100% {
+        transform: translateY(-50%) rotate(-15deg);
+    }
+    50% {
+        transform: translateY(-50%) rotate(15deg);
+    }
+}
+
+/* ASIDE CON FORMULARIO */
+.aside-wrapper {
+    background: #0d1b2a;
+    padding: 30px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.aside {
+    width: 100%;
+    max-width: 400px;
+}
+
+.aside h3 {
+    color: #00d4ff;
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    font-weight: 600;
+    text-align: center;
+}
+
+/* ESTILOS DEL FORMULARIO */
+.formulario {
+    background: #1b263b;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
+    border: 2px solid #415a77;
+}
+
+.formulario .form-group {
+    margin-bottom: 20px;
+}
+
+.formulario label {
+    display: block;
+    color: #00d4ff;
+    font-weight: 500;
+    margin-bottom: 8px;
+    font-size: 0.95rem;
+}
+
+.formulario input[type="text"],
+.formulario input[type="email"],
+.formulario input[type="tel"],
+.formulario input[type="date"],
+.formulario input[type="number"],
+.formulario input[type="password"],
+.formulario select,
+.formulario textarea {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #415a77;
+    border-radius: 8px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.95rem;
+    transition: all 0.3s;
+    box-sizing: border-box;
+    background: #0d1b2a;
+    color: #e0e1dd;
+}
+
+.formulario input:focus,
+.formulario select:focus,
+.formulario textarea:focus {
+    outline: none;
+    border-color: #00d4ff;
+    box-shadow: 0 0 10px rgba(0, 212, 255, 0.3);
+}
+
+.formulario textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.formulario button {
+    width: 100%;
+    padding: 14px;
+    background: linear-gradient(135deg, #00d4ff, #0096c7);
+    color: #0d1b2a;
+    border: none;
+    border-radius: 8px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.formulario button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(0, 212, 255, 0.5);
+}
+
+.formulario .form-check {
+    margin-bottom: 15px;
+}
+
+.formulario .form-check label {
+    display: inline;
+    margin-bottom: 0;
+    font-weight: 400;
+    color: #c8d3e0;
+}
+
+/* CARACTERÍSTICAS (Fortalezas, Debilidades, Habilidades) */
+.caracteristicas-row {
+    padding: 15px 0;
+    margin: 0;
+    background: #0d1b2a;
+}
+
+.caracteristica {
+    background: linear-gradient(135deg, #415a77, #1b263b);
+    color: white;
+    padding: 30px 20px;
+    min-height: 200px;
+    border-radius: 0;
+    margin-bottom: 0;
+    border-top: 3px solid #00d4ff;
+}
+
+.caracteristica h3 {
+    font-size: 1.3rem;
+    margin-bottom: 15px;
+    font-weight: 700;
+    color: #00d4ff;
+}
+
+.caracteristica-label {
+    font-size: 0.85rem;
+    opacity: 0.9;
+    margin-bottom: 10px;
+    font-weight: 300;
+}
+
+.caracteristica ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.caracteristica li {
+    padding: 5px 0;
+    opacity: 0.95;
+    font-weight: 400;
+}
+
+/* FOOTER */
+.footer {
+    background: linear-gradient(135deg, #1b263b, #0d1b2a);
+    color: white;
+    padding: 25px 20px;
+    text-align: left;
+    border-top: 3px solid #00d4ff;
+}
+
+.footer h3 {
+    margin: 0;
+    font-size: 1.3rem;
+    font-weight: 700;
+}
+
+.footer p {
+    margin: 10px 0 0 0;
+    font-size: 1rem;
+    font-weight: 500;
+    color: #00d4ff;
+}
+
+.footer-label {
+    font-size: 0.85rem;
+    opacity: 0.8;
+    font-weight: 300;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .caracteristica {
+        margin-bottom: 20px;
+    }
+
+    .caracteristicas-row .col-lg-4:last-child .caracteristica {
+        margin-bottom: 0;
+    }
+
+    .foto-perfil {
+        width: 150px;
+        height: 150px;
+    }
+}

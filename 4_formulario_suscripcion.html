@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de Suscripción - Juan Alcívar</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilos_negro_vino.css">
+</head>
+<body>
+    <div class="container-fluid p-0">
+        <!-- HEADER -->
+        <div class="row g-0">
+            <div class="col-12 header">
+                <p>Juan Sebastián Alcívar López</p>
+            </div>
+        </div>
+
+        <!-- MAIN Y ASIDE -->
+        <div class="row g-0">
+            <!-- MAIN -->
+            <div class="col-lg-8 col-md-7 col-sm-12 main">
+                <!-- FOTO REDONDA CON OBJETO ANIMADO -->
+                <div class="foto-container">
+                    <div class="objeto-animado objeto-engranaje">⚙️</div>
+                    <img src="css/foto4.jpg" alt="Juan Sebastián Alcívar López" class="foto-perfil">
+                </div>
+
+                <h3>Biografía</h3>
+                <p>
+                    Soy una persona responsable, curiosa y apasionada por la tecnología. Me gusta aprender cosas nuevas y aplicar mis conocimientos en proyectos que mezclen la innovación con el trabajo en equipo.
+                </p>
+                <p>
+                    Disfruto los retos que ponen a prueba mis habilidades en el área de las Tecnologías de la Información, ya que me permiten seguir creciendo tanto a nivel personal como profesional. Cada desafío técnico es una oportunidad para profundizar en conceptos, explorar nuevas tecnologías y encontrar soluciones eficientes a problemas complejos.
+                </p>
+                <p>
+                    Mi experiencia abarca desde el desarrollo de aplicaciones con Python y Java, hasta la administración de bases de datos relacionales y la configuración de infraestructuras de red. Me apasiona el mundo de los servidores, la virtualización y las tecnologías en la nube, áreas en las que he desarrollado habilidades prácticas que complementan mi formación teórica.
+                </p>
+                <p>
+                    El pensamiento lógico y estructurado me ha permitido abordar proyectos con una metodología clara, desde el análisis de requisitos hasta la documentación técnica. Creo firmemente en el aprendizaje continuo y en la importancia de mantenerse actualizado en un campo que evoluciona constantemente como es la tecnología.
+                </p>
+                <p>
+                    Mi meta es seguir desarrollándome en el ámbito tecnológico y contribuir con soluciones creativas que generen un impacto positivo, tanto en el entorno empresarial como en la sociedad. Busco oportunidades donde pueda aplicar mis conocimientos técnicos mientras sigo aprendiendo y creciendo profesionalmente.
+                </p>
+            </div>
+
+            <!-- ASIDE CON FORMULARIO DE SUSCRIPCIÓN -->
+            <div class="col-lg-4 col-md-5 col-sm-12 aside-wrapper">
+                <div class="aside">
+                    <h3>Suscripción</h3>
+                    <form class="formulario">
+                        <div class="form-group">
+                            <label for="nombreCompleto">Nombre completo</label>
+                            <input type="text" id="nombreCompleto" name="nombreCompleto" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="interes">Área de interés</label>
+                            <select id="interes" name="interes" required>
+                                <option value="">Selecciona una opción</option>
+                                <option value="tecnologia">Tecnología e IA</option>
+                                <option value="desarrollo">Desarrollo Web</option>
+                                <option value="datos">Ciencia de Datos</option>
+                                <option value="general">Contenido General</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="frecuencia">Frecuencia de emails</label>
+                            <select id="frecuencia" name="frecuencia" required>
+                                <option value="">Selecciona una opción</option>
+                                <option value="diario">Diario</option>
+                                <option value="semanal">Semanal</option>
+                                <option value="mensual">Mensual</option>
+                            </select>
+                        </div>
+                        <div class="form-check">
+                            <input type="checkbox" id="privacidad" name="privacidad" required>
+                            <label for="privacidad">Acepto política de privacidad</label>
+                        </div>
+                        <button type="submit">Suscribirme</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <!-- CARACTERÍSTICAS (Fortalezas, Debilidades, Habilidades) -->
+        <div class="row caracteristicas-row">
+            <!-- Fortalezas -->
+            <div class="col-lg-4 col-md-4 col-sm-12">
+                <div class="caracteristica">
+                    <h3>FORTALEZAS</h3>
+                    <ul>
+                        <li>- Análisis y resolución de problemas técnicos</li>
+                        <li>- Trabajo en equipo y comunicación efectiva</li>
+                        <li>- Responsabilidad y compromiso</li>
+                        <li>- Facilidad para aprender autónomamente</li>
+                        <li>- Pensamiento lógico y estructurado</li>
+                        <li>- Innovación tecnológica y mejora continua</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Debilidades -->
+            <div class="col-lg-4 col-md-4 col-sm-12">
+                <div class="caracteristica">
+                    <h3>ÁREAS DE MEJORA</h3>
+                    <ul>
+                        <li>- Profundizar en tecnologías emergentes</li>
+                        <li>- Mejorar habilidades de presentación</li>
+                        <li>- Desarrollar más experiencia en proyectos reales</li>
+                        <li>- Ampliar conocimientos en seguridad informática</li>
+                        <li>- Fortalecer gestión de proyectos complejos</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Habilidades -->
+            <div class="col-lg-4 col-md-4 col-sm-12">
+                <div class="caracteristica">
+                    <h3>HABILIDADES</h3>
+                    <ul>
+                        <li>- Programación: Python, Java, SQL</li>
+                        <li>- Bases de datos: PostgreSQL, MySQL</li>
+                        <li>- Redes y configuración de servidores</li>
+                        <li>- Sistemas: Linux, Windows Server</li>
+                        <li>- Virtualización y nube: VirtualBox, AWS, Azure</li>
+                        <li>- Documentación técnica y reportes</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- FOOTER -->
+        <div class="row g-0">
+            <div class="col-12 footer">
+                <p>29309-APLICACIÓN TECNOLOGÍAS WEB</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

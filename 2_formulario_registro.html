@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de Registro - Odalis Jácome</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilos_lila.css">
+</head>
+<body>
+    <div class="container-fluid p-0">
+        <!-- HEADER -->
+        <div class="row g-0">
+            <div class="col-12 header">
+                <p>Odalis Nayelly Jácome Zapata</p>
+            </div>
+        </div>
+
+        <!-- MAIN Y ASIDE -->
+        <div class="row g-0">
+            <!-- MAIN -->
+            <div class="col-lg-8 col-md-7 col-sm-12 main">
+                <!-- FOTO REDONDA CON OBJETO ANIMADO -->
+                <div class="foto-container">
+                    <div class="objeto-animado objeto-corazon">💜</div>
+                    <img src="css/foto2.jpg" alt="Odalis Nayelly Jácome Zapata" class="foto-perfil">
+                </div>
+
+                <h3>Biografía</h3>
+                <p>
+                    <strong>Fecha de nacimiento:</strong> 7 de diciembre de 2002<br>
+                    <strong>Nacionalidad:</strong> Ecuatoriana
+                </p>
+                <p>
+                    Soy Odalis Jácome, una persona apasionada por el aprendizaje constante y el crecimiento personal. Desde muy joven he mostrado interés por el desarrollo de nuevas habilidades y la búsqueda de metas que me permitan superarme día a día. Me considero una persona responsable, creativa y con una actitud positiva ante los retos.
+                </p>
+                <p>
+                    Me gusta participar en proyectos donde pueda aportar mis ideas y aprender del trabajo en equipo. Mi enfoque está en mejorar continuamente, tanto en el ámbito profesional como en el personal, valorando siempre la empatía, la honestidad y el compromiso como pilares fundamentales de mi vida.
+                </p>
+                <p>
+                    Disfruto de los desafíos que me permiten salir de mi zona de confort y descubrir nuevas capacidades. Creo firmemente en el poder de la colaboración y en que los mejores resultados se logran cuando trabajamos en equipo, respetando las ideas de todos y manteniendo siempre una comunicación clara y efectiva.
+                </p>
+                <p>
+                    Mi objetivo es seguir desarrollándome como profesional y como persona, contribuyendo positivamente en cada proyecto en el que participo y manteniendo siempre una actitud de servicio hacia los demás, porque considero que el éxito verdadero se mide por el impacto positivo que generamos en nuestro entorno.
+                </p>
+            </div>
+
+            <!-- ASIDE CON FORMULARIO DE REGISTRO -->
+            <div class="col-lg-4 col-md-5 col-sm-12 aside-wrapper">
+                <div class="aside">
+                    <h3>Registro</h3>
+                    <form class="formulario">
+                        <div class="form-group">
+                            <label for="nombreUsuario">Nombre de usuario</label>
+                            <input type="text" id="nombreUsuario" name="nombreUsuario" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="password">Contraseña</label>
+                            <input type="password" id="password" name="password" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="confirmPassword">Confirmar contraseña</label>
+                            <input type="password" id="confirmPassword" name="confirmPassword" required>
+                        </div>
+                        <div class="form-check">
+                            <input type="checkbox" id="terminos" name="terminos" required>
+                            <label for="terminos">Acepto términos y condiciones</label>
+                        </div>
+                        <button type="submit">Registrarse</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <!-- CARACTERÍSTICAS (Fortalezas, Debilidades, Habilidades) -->
+        <div class="row caracteristicas-row">
+            <!-- Fortalezas -->
+            <div class="col-lg-4 col-md-4 col-sm-12">
+                <div class="caracteristica">
+                    <h3>FORTALEZAS</h3>
+                    <ul>
+                        <li>- Responsabilidad y disciplina</li>
+                        <li>- Empatía y orientación hacia los demás</li>
+                        <li>- Perseverancia frente a los desafíos</li>
+                        <li>- Actitud positiva constante</li>
+                        <li>- Compromiso con objetivos personales y grupales</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Debilidades -->
+            <div class="col-lg-4 col-md-4 col-sm-12">
+                <div class="caracteristica">
+                    <h3>ÁREAS DE MEJORA</h3>
+                    <ul>
+                        <li>- Tendencia al autocrítica excesiva</li>
+                        <li>- Dificultad para priorizar bajo presión</li>
+                        <li>- Necesidad de validación externa</li>
+                        <li>- Indecisión ante múltiples opciones</li>
+                        <li>- Dificultad para establecer límites</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Habilidades -->
+            <div class="col-lg-4 col-md-4 col-sm-12">
+                <div class="caracteristica">
+                    <h3>HABILIDADES</h3>
+                    <ul>
+                        <li>- Comunicación clara y asertiva</li>
+                        <li>- Organización y manejo del tiempo</li>
+                        <li>- Adaptabilidad a nuevos entornos</li>
+                        <li>- Trabajo en equipo y colaboración</li>
+                        <li>- Creatividad para resolver problemas</li>
+                        <li>- Aprendizaje rápido y continuo</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- FOOTER -->
+        <div class="row g-0">
+            <div class="col-12 footer">
+                <p>29309-APLICACIÓN TECNOLOGÍAS WEB</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

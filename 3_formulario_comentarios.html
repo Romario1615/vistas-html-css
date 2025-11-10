@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de Comentarios - Millie Alvarez</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilos_turquesa.css">
+</head>
+<body>
+    <div class="container-fluid p-0">
+        <!-- HEADER -->
+        <div class="row g-0">
+            <div class="col-12 header">
+                <p>Millie Stefanny Alvarez Villón</p>
+            </div>
+        </div>
+
+        <!-- MAIN Y ASIDE -->
+        <div class="row g-0">
+            <!-- MAIN -->
+            <div class="col-lg-8 col-md-7 col-sm-12 main">
+                <!-- FOTO REDONDA CON OBJETO ANIMADO -->
+                <div class="foto-container">
+                    <div class="objeto-animado objeto-estrella">⭐</div>
+                    <img src="css/foto3.jpg" alt="Millie Stefanny Alvarez Villón" class="foto-perfil">
+                </div>
+
+                <h3>Biografía</h3>
+                <p>
+                    Soy una persona creativa, responsable y con una gran pasión por aprender cosas nuevas. Me encanta involucrarme en proyectos donde pueda combinar el trabajo en equipo con la innovación, especialmente en áreas que desafían mis habilidades y me permiten crecer personal y profesionalmente.
+                </p>
+                <p>
+                    Disfruto los retos que impulsan mi desarrollo y me motivan a seguir mejorando cada día. Creo firmemente que cada desafío es una oportunidad para descubrir nuevas capacidades y fortalecer las que ya poseo. Mi enfoque siempre está en la mejora continua y en aportar valor a cada proyecto en el que participo.
+                </p>
+                <p>
+                    Me caracterizo por ser una persona organizada que sabe gestionar su tiempo de manera efectiva, lo que me permite mantener un equilibrio entre mis responsabilidades académicas, personales y profesionales. La comunicación empática es una de mis fortalezas, ya que considero fundamental establecer relaciones basadas en el respeto y la comprensión mutua.
+                </p>
+                <p>
+                    Mi actitud positiva y mi disposición constante para aprender me permiten adaptarme rápidamente a nuevos entornos y situaciones. Me apasiona colaborar con otros, compartir conocimientos y construir soluciones conjuntas que generen un impacto positivo.
+                </p>
+                <p>
+                    Aspiro a seguir desarrollándome en ámbitos que combinen creatividad, tecnología y trabajo en equipo, siempre manteniendo mi compromiso con la excelencia y mi entusiasmo por enfrentar nuevos desafíos que me permitan seguir creciendo como profesional y como persona.
+                </p>
+            </div>
+
+            <!-- ASIDE CON FORMULARIO DE COMENTARIOS -->
+            <div class="col-lg-4 col-md-5 col-sm-12 aside-wrapper">
+                <div class="aside">
+                    <h3>Comentarios</h3>
+                    <form class="formulario">
+                        <div class="form-group">
+                            <label for="nombre">Tu nombre</label>
+                            <input type="text" id="nombre" name="nombre" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="calificacion">Calificación</label>
+                            <select id="calificacion" name="calificacion" required>
+                                <option value="">Selecciona una opción</option>
+                                <option value="5">⭐⭐⭐⭐⭐ Excelente</option>
+                                <option value="4">⭐⭐⭐⭐ Muy bueno</option>
+                                <option value="3">⭐⭐⭐ Bueno</option>
+                                <option value="2">⭐⭐ Regular</option>
+                                <option value="1">⭐ Necesita mejorar</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="comentario">Tu comentario</label>
+                            <textarea id="comentario" name="comentario" rows="5" required></textarea>
+                        </div>
+                        <div class="form-check">
+                            <input type="checkbox" id="anonimo" name="anonimo">
+                            <label for="anonimo">Publicar de forma anónima</label>
+                        </div>
+                        <button type="submit">Enviar comentario</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <!-- CARACTERÍSTICAS (Fortalezas, Debilidades, Habilidades) -->
+        <div class="row caracteristicas-row">
+            <!-- Fortalezas -->
+            <div class="col-lg-4 col-md-4 col-sm-12">
+                <div class="caracteristica">
+                    <h3>FORTALEZAS</h3>
+                    <ul>
+                        <li>- Perseverante y comprometida con objetivos</li>
+                        <li>- Buena capacidad de adaptación</li>
+                        <li>- Comunicación clara y empática</li>
+                        <li>- Trabajo bajo presión con organización</li>
+                        <li>- Actitud positiva y disposición para aprender</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Debilidades -->
+            <div class="col-lg-4 col-md-4 col-sm-12">
+                <div class="caracteristica">
+                    <h3>ÁREAS DE MEJORA</h3>
+                    <ul>
+                        <li>- Tendencia a asumir demasiadas tareas</li>
+                        <li>- Necesidad de mejorar la gestión del estrés</li>
+                        <li>- Dificultad para delegar responsabilidades</li>
+                        <li>- Autocrítica excesiva en algunos casos</li>
+                        <li>- Impaciencia ante procesos lentos</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Habilidades -->
+            <div class="col-lg-4 col-md-4 col-sm-12">
+                <div class="caracteristica">
+                    <h3>HABILIDADES</h3>
+                    <ul>
+                        <li>- Manejo de herramientas tecnológicas y ofimáticas</li>
+                        <li>- Investigación y redacción de informes</li>
+                        <li>- Organización de tareas y planificación</li>
+                        <li>- Trabajo en equipo y colaboración</li>
+                        <li>- Resolución creativa de problemas</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- FOOTER -->
+        <div class="row g-0">
+            <div class="col-12 footer">
+                <p>29309-APLICACIÓN TECNOLOGÍAS WEB</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

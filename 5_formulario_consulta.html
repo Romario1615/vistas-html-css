@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de Consulta - Romario Albán</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilos_azul_oscuro.css">
+</head>
+<body>
+    <div class="container-fluid p-0">
+        <!-- HEADER -->
+        <div class="row g-0">
+            <div class="col-12 header">
+                <p>Romario Javier Albán Moreta</p>
+            </div>
+        </div>
+
+        <!-- MAIN Y ASIDE -->
+        <div class="row g-0">
+            <!-- MAIN -->
+            <div class="col-lg-8 col-md-7 col-sm-12 main">
+                <!-- FOTO REDONDA CON OBJETO ANIMADO -->
+                <div class="foto-container">
+                    <div class="objeto-animado objeto-cohete">🚀</div>
+                    <img src="css/foto5.jpg" alt="Romario Javier Albán Moreta" class="foto-perfil">
+                </div>
+
+                <h3>Biografía</h3>
+                <p>
+                    Mi nombre es Romario Javier Albán Moreta, nací y vivo en Santo Domingo, Ecuador, una ciudad que considero tranquila, hermosa y llena de vida. Desde pequeño me ha apasionado la tecnología, por eso decidí estudiar la carrera de Tecnologías de la Información, donde he podido desarrollar mi curiosidad y creatividad a través de proyectos relacionados con programación, inteligencia artificial, redes y bases de datos.
+                </p>
+                <p>
+                    Soy una persona que disfruta aprender constantemente y aplicar el conocimiento en proyectos reales. He trabajado en desarrollos con Python, MySQL, React, FastAPI, Kivy y PyQt, integrando conceptos como machine learning, análisis de datos y diseño de interfaces modernas. Uno de mis mayores logros personales ha sido crear sistemas como un gestor de pastoreo bovino, combinando tecnología y campo, dos áreas que me identifican profundamente.
+                </p>
+                <p>
+                    Además de mi pasión por la tecnología, tengo un gran amor por los animales. En casa cuido de mi perro Scott, un Golden Retriever adulto de color crema, y también me dedico al cuidado de ganado lechero, siempre buscando métodos naturales para mantener su salud y productividad.
+                </p>
+                <p>
+                    En mi tiempo libre, me gusta salir a caminar con mis perros, leer libros como "Focus" de Daniel Goleman, escuchar música pop latina y ver películas de ciencia ficción o comedia. También disfruto mucho viajar: he recorrido gran parte de Ecuador, he pasado por Colombia y Perú, y sueño con conocer Noruega para ver la aurora boreal.
+                </p>
+                <p>
+                    Me considero una persona curiosa, responsable y perseverante, con el deseo de crecer tanto en lo profesional como en lo personal, aportando al desarrollo tecnológico del país y aplicando la innovación al servicio de las personas y del medio ambiente.
+                </p>
+            </div>
+
+            <!-- ASIDE CON FORMULARIO DE CONSULTA -->
+            <div class="col-lg-4 col-md-5 col-sm-12 aside-wrapper">
+                <div class="aside">
+                    <h3>Consulta Profesional</h3>
+                    <form class="formulario">
+                        <div class="form-group">
+                            <label for="empresa">Empresa/Organización</label>
+                            <input type="text" id="empresa" name="empresa" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contacto">Persona de contacto</label>
+                            <input type="text" id="contacto" name="contacto" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email corporativo</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="servicio">Tipo de servicio</label>
+                            <select id="servicio" name="servicio" required>
+                                <option value="">Selecciona una opción</option>
+                                <option value="desarrollo">Desarrollo de Software</option>
+                                <option value="consultoria">Consultoría Técnica</option>
+                                <option value="ia">Proyectos de IA/ML</option>
+                                <option value="bd">Bases de Datos</option>
+                                <option value="otro">Otro</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="presupuesto">Presupuesto estimado (USD)</label>
+                            <input type="number" id="presupuesto" name="presupuesto" min="0">
+                        </div>
+                        <div class="form-group">
+                            <label for="detalles">Detalles del proyecto</label>
+                            <textarea id="detalles" name="detalles" rows="3" required></textarea>
+                        </div>
+                        <button type="submit">Enviar consulta</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <!-- CARACTERÍSTICAS (Fortalezas, Debilidades, Habilidades) -->
+        <div class="row caracteristicas-row">
+            <!-- Fortalezas -->
+            <div class="col-lg-4 col-md-4 col-sm-12">
+                <div class="caracteristica">
+                    <h3>FORTALEZAS</h3>
+                    <ul>
+                        <li>- Aprendizaje constante</li>
+                        <li>- Curiosidad tecnológica</li>
+                        <li>- Creatividad e innovación</li>
+                        <li>- Responsabilidad y perseverancia</li>
+                        <li>- Amor por los animales</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Debilidades -->
+            <div class="col-lg-4 col-md-4 col-sm-12">
+                <div class="caracteristica">
+                    <h3>DEBILIDADES</h3>
+                    <ul>
+                        <li>- Perfeccionismo en proyectos</li>
+                        <li>- Dificultad para delegar</li>
+                        <li>- Impaciencia por resultados</li>
+                        <li>- Multitarea excesiva</li>
+                        <li>- Dificultad para decir "no"</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Habilidades -->
+            <div class="col-lg-4 col-md-4 col-sm-12">
+                <div class="caracteristica">
+                    <h3>HABILIDADES</h3>
+                    <ul>
+                        <li>- Python & Machine Learning</li>
+                        <li>- React & FastAPI</li>
+                        <li>- MySQL & Bases de Datos</li>
+                        <li>- Kivy & PyQt (Interfaces)</li>
+                        <li>- Análisis de Datos & IA</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- FOOTER -->
+        <div class="row g-0">
+            <div class="col-12 footer">
+                <p>29309-APLICACIÓN TECNOLOGÍAS WEB</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
